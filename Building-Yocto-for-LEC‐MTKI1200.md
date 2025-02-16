@@ -77,4 +77,6 @@ $ bitbake rity-demo-image
 2.5 Image is generated  in `<build_dir>/tmp/deploy/image/lec-mtk-i1200-qspi/`. 
 
 
+# 3. Flashing Documentation
 
+Refer to the [wiki](https://www.ipi.wiki/pages/rb5n-docs?page=LEC-RB5N-8G-YOCTO-FLASH-PROCEDURE_SOP.html#LEC-RB5N-8G-YOCTO-FLASH-PROCEDURE_SOP.html) page for Flashing instructions .
