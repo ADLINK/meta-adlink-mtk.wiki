@@ -66,5 +66,5 @@ $ bitbake rity-demo-image
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.5 Image is generated  in `<build_dir>/tmp/deploy/image/osm-mtk510/`. 
+2.4 Image is generated  in `<build_dir>/tmp/deploy/image/osm-mtk510/`. 
 
