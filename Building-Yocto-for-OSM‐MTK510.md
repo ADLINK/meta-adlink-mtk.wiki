@@ -45,18 +45,18 @@ $ cd mtk-yocto-bsp
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/rity-kirkstone-v24.0) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-mtk-yocto-kirkstone) you can find the available branches and manifest files.
 
 kirkstone branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest.git -b rity-kirkstone-v24.0 -m default.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-mtk-yocto-kirkstone -m osm-mtk510_2v1.0.0.xml
 $ repo sync
-$ source setup_adlink_env.sh -b build-av -m absolute-vision
+$ source setup_adlink_env.sh -b <build_dir> -m osm-mtk510
 ```
 
 
-2.3 Build the image
+2.4 Build the image
 
 
 ```sh
@@ -66,5 +66,9 @@ $ bitbake rity-demo-image
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.4 Image is generated  in `<build_dir>/tmp/deploy/image/osm-mtk510/`. 
+2.5 Image is generated  in `<build_dir>/tmp/deploy/image/osm-mtk510/`. 
 
+
+# 3. Flashing Documentation
+
+Refer to the [wiki](https://www.ipi.wiki/pages/1200-docs?page=FlashingYocto.html#FlashingYocto.html) page for Flashing instructions .
