@@ -79,4 +79,4 @@ $ bitbake rity-demo-image
 
 # 3. Flashing Documentation
 
-Refer to the [wiki](https://www.ipi.wiki/pages/1200-docs?page=BootFromUFS.html#BootFromUFS.html) page for Flashing instructions .
+Refer to the [wiki](https://www.ipi.wiki/pages/1200-docs?page=FlashingYocto.html#FlashingYocto.html) page for Flashing instructions .
