@@ -52,7 +52,7 @@ scarthgap branch
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b rity-scarthgap-v25.1 -m osm-520.xml
 $ repo sync
-$ source setup_adlink_env.sh -b <build_dir> -m osm-mtk520
+$ source setup_adlink_env.sh -b <build_dir> 
 ```
 
 
