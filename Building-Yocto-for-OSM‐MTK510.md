@@ -50,7 +50,7 @@ $ cd mtk-yocto-bsp
 kirkstone branch
 
 ```sh
-$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-mtk-yocto-kirkstone -m osm-mtk510_2v1.0.0.xml
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-mtk-yocto-kirkstone -m osm-mtk510_2v4.1.0.xml
 $ repo sync
 $ source setup_adlink_env.sh -b <build_dir> -m osm-mtk510
 ```
