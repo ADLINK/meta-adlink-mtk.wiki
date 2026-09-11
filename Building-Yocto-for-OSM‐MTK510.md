@@ -47,7 +47,7 @@ $ cd mtk-yocto-bsp
 
 > It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-mtk-yocto-kirkstone) you can find the available branches and manifest files.
 
-kirkstone branch
+scarthgap branch
 
 ```sh
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b rity-scarthgap-v25.1 -m osm-mtkX-25.1.xml
