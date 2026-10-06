@@ -55,6 +55,14 @@ $ repo sync
 $ source setup_adlink_env.sh -b <build_dir> 
 ```
 
+Required Setting in conf/local.conf to build the image with the MediaTek NDA Yocto recipes.
+```sh
+$ vi <build_dir>/conf/local.conf
+NDA_BUILD = "1"
+```
+
+Please set up your machine configuration to support build NDA related recipes , check/follow the link for further instructions 
+[NDA](https://gitlab.com/mediatek/aiot/nda)
 
 2.4 Build the image
 
