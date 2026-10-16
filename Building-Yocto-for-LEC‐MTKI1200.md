@@ -45,7 +45,7 @@ $ cd mtk-yocto-bsp
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-mtk-yocto-kirkstone) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/rity-scarthgap-v25.1) you can find the available branches and manifest files.
 
 kirkstone branch
 
@@ -53,6 +53,17 @@ kirkstone branch
 $ repo init -u https://github.com/ADLINK/adlink-manifest -b lec-mtk-yocto-kirkstone -m 24.1.xml
 $ repo sync
 $ source setup_adlink_env.sh -b build
+```
+
+scarthgap branch
+
+```sh
+$ repo init -u https://github.com/ADLINK/adlink-manifest -b rity-scarthgap-v25.1 -m lec-mtk-i1200-25.1.xml
+$ repo sync
+# for UFS
+$ source setup_adlink_env.sh -b build -m lec-mtk-i1200-ufs
+# for QSPI
+$ source setup_adlink_env.sh -b build -m lec-mtk-i1200-qspi
 ```
 
 2.3 Required Setting in conf/local.conf to support 8MB NOR flash
