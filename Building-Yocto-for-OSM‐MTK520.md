@@ -45,7 +45,7 @@ $ cd mtk-yocto-bsp
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-mtk-yocto-kirkstone) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/rity-scarthgap-v25.1) you can find the available branches and manifest files.
 
 scarthgap branch
 
