@@ -93,8 +93,9 @@ $ bitbake rity-demo-image
 
 > **Note:** Sometimes the build may fail due to the traffic/server try again after sometime
 
-2.5 Image is generated  in `<build_dir>/tmp/deploy/image/lec-mtk-i1200-qspi/`. 
+2.5 Image is generated  in `<build_dir>/tmp/deploy/image/lec-mtk-i1200-<MACHINE_NAME>/`.
 
+> **Note:** The <MACHINE_NAME> is selected during the build environment setup
 
 # 3. Flashing Documentation
 
