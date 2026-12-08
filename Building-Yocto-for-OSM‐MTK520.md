@@ -77,3 +77,6 @@ $ bitbake rity-demo-image
 2.5 Image is generated  in `<build_dir>/tmp/deploy/image/osm-mtk520/`. 
 
 
+# 3. Flashing Documentation
+
+Refer to the [wiki](https://www.ipi.wiki/pages/osm-520-docs?page=FlashingYocto.html) page for Flashing instructions .
