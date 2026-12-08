@@ -45,7 +45,7 @@ $ cd mtk-yocto-bsp
 
 2.2 Download the required meta-layers.
 
-> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/lec-mtk-yocto-kirkstone) you can find the available branches and manifest files.
+> It's recommended to use the latest branch and manifest file to build the Yocto image. [Here](https://github.com/ADLINK/adlink-manifest/tree/rity-scarthgap-v25.1) you can find the available branches and manifest files.
 
 scarthgap branch
 
@@ -79,4 +79,4 @@ $ bitbake rity-demo-image
 
 # 3. Flashing Documentation
 
-Refer to the [wiki](https://www.ipi.wiki/pages/1200-docs?page=FlashingYocto.html#FlashingYocto.html) page for Flashing instructions .
+Refer to the [wiki](https://www.ipi.wiki/pages/osm-510-docs?page=YoctoFlashingGuide.html) page for Flashing instructions .
